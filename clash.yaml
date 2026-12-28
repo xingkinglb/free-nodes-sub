@@ -1,0 +1,425 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: true
+geodata-mode: true
+geo-auto-update: true
+dns:
+  enable: true
+  ipv6: true
+  nameserver:
+  - 1.1.1.1
+  - 8.8.8.8
+proxies:
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-01-ss
+  password: '123456'
+  port: 5555
+  server: 8.209.245.25
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-02-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-03-ss
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- name: 🇯🇵JP-04-vless
+  network: ws
+  port: 52923
+  server: 140.245.91.236
+  type: vless
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  ws-opts:
+    headers:
+      host: 140.245.91.236:52923
+    path: /
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP-05-vless
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: e295fe30ac8e9c41
+  server: node2.565651.xyz
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP-06-vless
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
+    short-id: 9b1813e63f474741
+  server: 103.204.174.80
+  servername: gateway.icloud.com
+  tls: true
+  type: vless
+  uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-07-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss
+- name: 🇯🇵JP-08-http
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  username: bnVsbDpudWxs
+  tls: true
+  skip-cert-verify: true
+- name: 🇯🇵JP-09-socks5
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+- name: 🇯🇵JP-10-socks5
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-11-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+- name: 🇯🇵JP-12-http
+  port: 443
+  server: fan.587475.xyz
+  sni: fan.587475.xyz
+  tls: true
+  type: http
+- name: 🇯🇵JP-13-http
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇯🇵JP-14-http
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-01-vless
+  network: ws
+  port: 443
+  server: 172.66.0.172
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: 🇸🇬SG-02-vless
+  type: vless
+  server: 104.17.139.125
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  encryption: none
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-03-vless
+  network: ws
+  port: 443
+  server: www.hltv.org
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-04-vless
+  network: ws
+  port: 443
+  server: 172.64.150.17
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-05-vless
+  network: ws
+  port: 443
+  server: icook.hk
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- client-fingerprint: chrome
+  name: 🇸🇬SG-06-vless
+  network: ws
+  port: 443
+  server: www.garmin.com
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-07-vless
+  network: ws
+  port: 443
+  server: cu.877774.xyz
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- cipher: aes-256-gcm
+  name: 🇸🇬SG-08-ss
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇬SG-09-ss
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬SG-10-ss
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬SG-11-ss
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬SG-12-ss
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-13-vmess
+  port: 11371
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇸🇬SG-14-vless
+  network: ws
+  port: 443
+  server: 213.35.126.38
+  tls: false
+  type: vless
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  ws-opts:
+    headers:
+      Host: 213.35.126.38
+    path: /
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-15-vless
+  port: 17490
+  server: onhit.shalanax.com
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 51d16b84-aa13-4150-9763-b2f517b4d776
+- name: 🇸🇬SG-16-vless
+  network: ws
+  port: 2053
+  server: 217.142.185.237
+  tls: false
+  type: vless
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  ws-opts:
+    headers:
+      Host: 217.142.185.237
+    path: /
+- name: 🇸🇬SG-17-vless
+  type: vless
+  server: specialforces.asia
+  port: 443
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  encryption: none
+  tls: true
+  servername: m.zoom.us
+  skip-cert-verify: true
+- name: 🇸🇬SG-18-hysteria2
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  port: 16435
+  server: 168.138.161.153
+  sni: zaobasg.890718.xyz
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: 🇭🇰HK-01-ss
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- name: 🇭🇰HK-02-http
+  port: 8080
+  server: 34.96.238.40
+  skip-cert-verify: true
+  type: http
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰HK-03-vless
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+  server: 213.110.70.181
+  servername: addons.mozilla.org
+  tls: true
+  type: vless
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+- name: 🇭🇰HK-04-socks5
+  type: socks5
+  server: 8.217.208.190
+  port: 3060
+  username: '123'
+  password: '123'
+- name: 🇰🇷KR-01-trojan
+  server: 43.200.1.210
+  port: 443
+  type: trojan
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  sni: 43.200.1.210
+  skip-cert-verify: false
+- name: 🇰🇷KR-02-trojan
+  server: 3.38.185.207
+  port: 443
+  type: trojan
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  sni: 3.38.185.207
+  skip-cert-verify: true
+  udp: true
+- name: 🇰🇷KR-03-vless
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
+- name: 🇰🇷KR-04-socks5
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+proxy-groups:
+- name: 节点选择
+  type: select
+  proxies:
+  - 自动优选
+  - DIRECT
+- name: 自动优选
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇯🇵JP-01-ss
+  - 🇯🇵JP-02-ss
+  - 🇯🇵JP-03-ss
+  - 🇯🇵JP-04-vless
+  - 🇯🇵JP-05-vless
+  - 🇯🇵JP-06-vless
+  - 🇯🇵JP-07-ss
+  - 🇯🇵JP-08-http
+  - 🇯🇵JP-09-socks5
+  - 🇯🇵JP-10-socks5
+  - 🇯🇵JP-11-ss
+  - 🇯🇵JP-12-http
+  - 🇯🇵JP-13-http
+  - 🇯🇵JP-14-http
+  - 🇸🇬SG-01-vless
+  - 🇸🇬SG-02-vless
+  - 🇸🇬SG-03-vless
+  - 🇸🇬SG-04-vless
+  - 🇸🇬SG-05-vless
+  - 🇸🇬SG-06-vless
+  - 🇸🇬SG-07-vless
+  - 🇸🇬SG-08-ss
+  - 🇸🇬SG-09-ss
+  - 🇸🇬SG-10-ss
+  - 🇸🇬SG-11-ss
+  - 🇸🇬SG-12-ss
+  - 🇸🇬SG-13-vmess
+  - 🇸🇬SG-14-vless
+  - 🇸🇬SG-15-vless
+  - 🇸🇬SG-16-vless
+  - 🇸🇬SG-17-vless
+  - 🇸🇬SG-18-hysteria2
+  - 🇭🇰HK-01-ss
+  - 🇭🇰HK-02-http
+  - 🇭🇰HK-03-vless
+  - 🇭🇰HK-04-socks5
+  - 🇰🇷KR-01-trojan
+  - 🇰🇷KR-02-trojan
+  - 🇰🇷KR-03-vless
+  - 🇰🇷KR-04-socks5
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,节点选择
